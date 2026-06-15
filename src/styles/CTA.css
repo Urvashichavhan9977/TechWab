@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+/* ==========================
+   USE CASE SECTION
+========================== */
+.cta-section{
+  padding:90px 8%;
+  background:#f8fafc;
+  text-align:center;
+}
+
+.cta-top-text{
+  font-size:15px;
+  color:#6b7280;
+  margin-bottom:25px;
+}
+
+.cta-top-text span{
+  color:#4f46e5;
+  font-weight:700;
+}
+
+.cta-title{
+  font-size:32px;
+  font-weight:700;
+  color:#111827;
+  margin-bottom:70px;
+}
+
+.timeline{
+  position:relative;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:30px;
+}
+
+.timeline::before{
+  content:"";
+  position:absolute;
+  top:78px;
+  left:6%;
+  right:6%;
+  height:1px;
+  background:#d1d5db;
+}
+
+.timeline-item{
+  position:relative;
+  z-index:2;
+}
+
+.timeline-icon{
+  width:70px;
+  height:70px;
+  background:#f3f4f6;
+  border-radius:50%;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:28px;
+}
+
+.timeline-number{
+  width:38px;
+  height:38px;
+  background:#fff;
+  border:1px solid #cbd5e1;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin:20px auto;
+  font-weight:600;
+  font-size:15px;
+  color:#334155;
+}
+
+.timeline-item h3{
+  font-size:18px;
+  font-weight:600;
+  margin-bottom:12px;
+  color:#111827;
+}
+
+.timeline-item p{
+  color:#0f766e;
+  line-height:1.7;
+  font-size:14px;
+  max-width:220px;
+  margin:auto;
+}
+
+@media(max-width:992px){
+
+  .timeline{
+    grid-template-columns:repeat(2,1fr);
+    gap:40px;
+  }
+
+  .timeline::before{
+    display:none;
+  }
+
+  .cta-title{
+    font-size:28px;
+  }
+
+}
+
+@media(max-width:768px){
+
+  .cta-section{
+    padding:70px 6%;
+  }
+
+  .timeline{
+    grid-template-columns:1fr;
+  }
+
+  .cta-title{
+    font-size:24px;
+  }
+
+  .timeline-item h3{
+    font-size:17px;
+  }
+
+}

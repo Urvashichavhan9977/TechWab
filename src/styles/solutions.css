@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+/* ==========================
+   USE CASE SECTION
+========================== */
+.solutions{
+  background:#f8fafc;
+  width:100%;
+  padding-top:5px;
+  margin:0;
+}
+
+/* HEADER */
+.solutions-header{
+  text-align:center;
+  font-size:52px;
+  font-weight:800;
+  color:#0f172a;
+  max-width:1100px;
+  margin:10px auto 5px;
+  line-height:1.2;
+}
+
+/* ALL SECTIONS */
+.solution-section{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:70px;
+
+  width:100%;
+
+  padding:18px 6% !important;
+  margin:0 !important;
+}
+
+/* REMOVE EXTRA GAP BETWEEN SECTIONS 3 & 4 */
+.solution-section + .solution-section{
+  margin-top:-10px;   /* 👈 pulls all sections closer */
+}
+
+/* reverse */
+.reverse{
+  flex-direction:row-reverse;
+}
+
+/* CONTENT */
+.solution-content{
+  flex:1;
+}
+
+/* MAIN HEADING */
+.solution-content h2{
+  font-size:40px;
+  font-weight:700;
+  color:#000000;
+  margin-bottom:10px;
+  line-height:1.2;
+}
+
+/* PARAGRAPH */
+.solution-content p{
+  font-size:16px;
+  color:#000000;
+  line-height:1.7;
+  margin-bottom:8px;
+}
+
+/* LIST */
+.solution-content ul{
+  margin-top:8px;
+}
+
+.solution-content li{
+  font-size:16px;
+  color:#000000;
+  margin-bottom:6px;
+}
+
+/* IMAGE */
+.solution-image{
+  flex:1;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* IMAGE ANIMATION */
+.solution-image img{
+  width:100%;
+  max-width:650px;
+  object-fit:contain;
+
+  filter:drop-shadow(0 15px 30px rgba(0,0,0,.10));
+
+  animation:floatUpDown 4s ease-in-out infinite;
+  transition:transform .3s ease;
+}
+
+.solution-image img:hover{
+  transform:scale(1.05);
+}
+
+/* FLOAT */
+@keyframes floatUpDown{
+  0%{ transform:translateY(0); }
+  50%{ transform:translateY(-15px); }
+  100%{ transform:translateY(0); }
+}
+
+/* RESPONSIVE */
+@media(max-width:992px){
+
+  .solution-section{
+    flex-direction:column;
+    text-align:center;
+    gap:25px;
+    padding:16px 5% !important;
+  }
+
+  .reverse{
+    flex-direction:column;
+  }
+
+  .solutions-header{
+    font-size:40px;
+    margin-bottom:0;
+  }
+
+  .solution-content h2{
+    font-size:32px;
+  }
+}
+
+@media(max-width:576px){
+
+  .solutions-header{
+    font-size:30px;
+  }
+
+  .solution-content h2{
+    font-size:26px;
+  }
+
+  .solution-content p,
+  .solution-content li{
+    font-size:14px;
+  }
+
+  .solution-image img{
+    max-width:100%;
+  }
+}
+.login-right{
+  padding:20px;
+}
+
+.login-card{
+  width:340px;
+}
+
+.login-card h1{
+  font-size:26px;
+}
+
+.form-group input{
+  height:42px;
+}

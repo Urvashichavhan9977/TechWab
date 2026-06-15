@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+/* ==========================
+   USE CASE SECTION
+========================== */
+.faq{
+  padding:40px 20px;   /* 👈 कम padding */
+  background:#f8fafc;
+  margin-top:-20px;    /* 👈 header gap reduce करने के लिए */
+  scroll-margin-top:80px;
+}
+
+/* TITLE */
+.faq-title{
+  text-align:center;
+  font-size:44px;
+  font-weight:700;
+  margin-bottom:60px;  /* 👈 reduced */
+  color:#111827;
+}
+
+/* CONTAINER */
+.faq-container{
+  max-width:900px;
+  width:100%;
+  margin:0 auto;
+}
+
+/* ITEM */
+.faq-item{
+  background:#fff;
+  border-radius:16px;
+  margin-bottom:10px;  /* 👈 reduced */
+  overflow:hidden;
+  box-shadow:0 5px 18px rgba(0,0,0,.06);
+}
+
+/* QUESTION */
+.faq-question{
+  width:100%;
+  background:#fff;
+  border:none;
+  padding:26px 20px;   /* 👈 reduced */
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  cursor:pointer;
+  font-size:18px;
+  font-weight:600;
+}
+
+/* ANSWER */
+.faq-answer{
+  padding:0 20px 12px;  /* 👈 reduced */
+  color:#64748b;
+  line-height:1.7;
+}
+.faq-subtitle{
+  text-align:center;
+  font-size:18px;
+  color:#2c2e33;
+  margin-bottom:30px;
+  margin-top:15px;
+}

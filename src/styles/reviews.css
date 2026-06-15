@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+/* ==========================
+   USE CASE SECTION
+========================== */
+.reviews-section{
+  padding:80px 8%;
+  background:#f9fafb;
+  overflow:hidden;
+}
+
+.reviews-container{
+  max-width:1200px;
+  margin:auto;
+  text-align:center;   /* 👈 center fix */
+}
+
+/* 🔥 CENTER + BOX TITLE */
+.reviews-title{
+  display:inline-block;
+  font-size:22px;
+  font-weight:700;
+  margin:0 auto 80px;  /* 👈 spacing increased */
+  padding:10px 24px;
+  border-radius:50px;
+  background:#fff;
+  border:1px solid #e5e7eb;
+  color:#111827;
+  box-shadow:0 5px 15px rgba(0,0,0,0.06);
+}
+
+/* Slider wrapper */
+.slider{
+  overflow:hidden;
+  position:relative;
+}
+
+/* moving track */
+.slide-track{
+  display:flex;
+  gap:20px;
+  width:calc(300px * 6);
+  animation:scroll 18s linear infinite;
+}
+
+/* card */
+.card{
+  min-width:300px;
+  background:#fff;
+  padding:20px;
+  border-radius:14px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.08);
+  flex-shrink:0;
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+.stars{
+  color:#facc15;
+  margin-bottom:10px;
+}
+
+.review-text{
+  color:#6b7280;
+  margin-bottom:15px;
+}
+
+.name{
+  font-weight:700;
+  color:#111827;
+}
+
+.company{
+  color:#2563eb;
+  font-size:14px;
+}
+
+/* animation */
+@keyframes scroll{
+  0%{
+    transform:translateX(0);
+  }
+  100%{
+    transform:translateX(-50%);
+  }
+}

@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+/* ==========================
+   USE CASE SECTION
+========================== */
+.navbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:14px 5%;
+  background:#fff;
+  position:sticky;
+  top:0;
+  z-index:999;
+  box-shadow:0 4px 10px rgba(0,0,0,.06);
+}
+
+/* LOGO */
+
+.logo{
+  font-size:24px;
+  font-weight:800;
+  color:#2563eb;
+  cursor:pointer;
+}
+
+/* DESKTOP LINKS */
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:28px;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:#111827;
+  font-weight:600;
+  font-size:16px;
+  letter-spacing:.3px;
+  transition:.3s;
+  padding:6px 10px;
+  border-radius:8px;
+}
+
+.nav-links a:hover{
+  color:#2563eb;
+  background:#eff6ff;
+}
+
+/* RIGHT SIDE */
+
+.nav-actions{
+  display:flex;
+  align-items:center;
+}
+
+/* LOGIN BUTTON */
+
+.login-btn{
+  background:#2563eb;
+  color:#fff;
+  border:none;
+  padding:9px 16px;
+  border-radius:10px;
+  font-weight:600;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.login-btn:hover{
+  background:#1d4ed8;
+  transform:translateY(-1px);
+}
+
+/* HAMBURGER ICON */
+
+.menu-icon{
+  display:none;
+  font-size:32px;
+  cursor:pointer;
+  color:#111827;
+}
+
+/* MOBILE MENU */
+
+.mobile-menu{
+  display:none;
+}
+
+/* MOBILE VIEW */
+
+@media(max-width:768px){
+
+  .navbar{
+    padding:12px 5%;
+  }
+
+  .logo{
+    font-size:20px;
+  }
+
+  /* Hide Desktop Items */
+
+  .nav-links{
+    display:none;
+  }
+
+  .nav-actions{
+    display:none;
+  }
+
+  /* Show Hamburger */
+
+  .menu-icon{
+    display:block;
+  }
+
+  /* Mobile Dropdown */
+
+  .mobile-menu.active{
+    position:absolute;
+    top:70px;
+    right:20px;
+    width:230px;
+    background:#fff;
+    padding:20px;
+    border-radius:14px;
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+    box-shadow:0 8px 30px rgba(0,0,0,.12);
+    animation:slideDown .3s ease;
+  }
+
+  .mobile-menu a{
+    text-decoration:none;
+    color:#111827;
+    font-size:17px;
+    font-weight:600;
+    transition:.3s;
+  }
+
+  .mobile-menu a:hover{
+    color:#2563eb;
+  }
+
+  .mobile-menu .login-btn{
+    width:100%;
+  }
+}
+
+/* ANIMATION */
+
+@keyframes slideDown{
+
+  from{
+    opacity:0;
+    transform:translateY(-10px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+
+}
